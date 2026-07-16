@@ -1,5 +1,5 @@
 // App.jsx
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -17,6 +17,11 @@ import Navbar from './components/Navbar';
 import './index.css';
 
 function App() {
+  const [theme, setTheme] = useState(
+    localStorage.getItem('theme') ||
+    (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+  );
+
   useEffect(() => {
     AOS.init({
       duration: 1000,
@@ -24,14 +29,28 @@ function App() {
     });
   }, []);
 
+  useEffect(() => {
+    const root = window.document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    localStorage.setItem('theme', theme);
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme(theme === 'dark' ? 'light' : 'dark');
+  };
+
   return (
     <Routes>
       {/* Home route */}
       <Route
         path="/"
         element={
-          <div className="w-screen bg-white">
-            <Navbar />
+          <div className="w-full bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 min-h-screen transition-colors duration-300">
+            <Navbar theme={theme} toggleTheme={toggleTheme} />
             <Hero />
             <About />
             <Skills />

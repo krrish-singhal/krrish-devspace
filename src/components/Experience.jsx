@@ -44,14 +44,14 @@ function Experience() {
   ];
 
   return (
-    <section id="experience" className="py-20 bg-white">
+    <section id="experience" className="py-20 bg-white dark:bg-gray-950 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-bold mb-4">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
             My <span className="text-[#3cf26f]">Experience</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+          <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg max-w-3xl mx-auto">
             Professional roles, responsibilities, and hands-on product delivery.
           </p>
         </div>
@@ -61,7 +61,7 @@ function Experience() {
           {experiences.map((exp, index) => (
             <div
               key={index}
-              className="bg-gray-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300"
+              className="bg-gray-50 dark:bg-gray-900 border border-transparent dark:border-gray-800 rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-xl transition-all duration-300"
             >
               <div className="flex flex-col md:flex-row gap-6">
                 {/* Icon */}
@@ -73,32 +73,32 @@ function Experience() {
 
                 {/* Content */}
                 <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                  <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
                     {exp.title}
                   </h3>
                   <p className="text-[#3cf26f] font-semibold text-lg">
                     {exp.company}
                   </p>
-                  <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-gray-500">
+                  <p className="mb-3 text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
                     {exp.role}
                   </p>
                   
                   <div className="flex flex-wrap gap-4 mb-4">
-                    <div className="flex items-center gap-2 text-gray-600">
+                    <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
                       <FaCalendarAlt className="w-4 h-4" />
                       <span>{exp.duration}</span>
                     </div>
-                    <div className="flex items-center gap-2 text-gray-600">
+                    <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
                       <FaMapMarkerAlt className="w-4 h-4" />
                       <span>{exp.location}</span>
                     </div>
                   </div>
 
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                     {exp.description}
                   </p>
 
-                  <ul className="mt-4 space-y-2 text-gray-600">
+                  <ul className="mt-4 space-y-2 text-gray-600 dark:text-gray-300">
                     {exp.highlights.map((highlight) => (
                       <li key={highlight} className="flex gap-3">
                         <span className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#3cf26f]" />

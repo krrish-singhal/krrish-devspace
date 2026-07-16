@@ -41,10 +41,10 @@ const skillGroups = [
     description: 'Modern frameworks and libraries for scalable web, mobile, and server-side development.',
     skills: [
       { name: 'React.js', icon: SiReact, color: 'text-cyan-500' },
-      { name: 'Next.js', icon: SiNextdotjs, color: 'text-gray-950' },
+      { name: 'Next.js', icon: SiNextdotjs, color: 'text-gray-950 dark:text-white' },
       { name: 'React Native', icon: SiReact, color: 'text-cyan-500' },
       { name: 'Node.js', icon: SiNodedotjs, color: 'text-green-600' },
-      { name: 'Express.js', icon: SiExpress, color: 'text-gray-800' },
+      { name: 'Express.js', icon: SiExpress, color: 'text-gray-800 dark:text-gray-200' },
       { name: 'Tailwind CSS', icon: SiTailwindcss, color: 'text-sky-500' },
     ],
   },
@@ -83,13 +83,13 @@ const codingProfiles = [
 
 function Skills() {
   return (
-    <section id="skills" className="py-20 bg-white">
+    <section id="skills" className="py-20 bg-white dark:bg-gray-950 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-bold mb-4">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
             My <span className="text-[#3cf26f]">Skills</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+          <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg max-w-3xl mx-auto">
             A clear breakdown of the technologies I use across web, mobile, backend, and data-driven products.
           </p>
         </div>
@@ -101,19 +101,19 @@ function Skills() {
             return (
               <div
                 key={group.title}
-                className="bg-gray-50 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-gray-50 dark:bg-gray-900 border border-transparent dark:border-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <div className="mb-5 flex items-center gap-4">
                   <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3cf26f] to-[#2dd15f] text-white">
                     <GroupIcon className="h-7 w-7" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-gray-900">{group.title}</h3>
-                    <p className="text-sm text-gray-500">{group.skills.length} skills</p>
+                    <h3 className="text-xl font-bold text-gray-900 dark:text-white">{group.title}</h3>
+                    <p className="text-sm text-gray-500 dark:text-gray-400">{group.skills.length} skills</p>
                   </div>
                 </div>
 
-                <p className="mb-6 text-sm leading-relaxed text-gray-600">
+                <p className="mb-6 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
                   {group.description}
                 </p>
 
@@ -124,10 +124,10 @@ function Skills() {
                     return (
                       <div
                         key={skill.name}
-                        className="flex min-h-14 items-center gap-3 rounded-xl border border-gray-200 bg-white px-3 py-3"
+                        className="flex min-h-14 items-center gap-3 rounded-xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 px-3 py-3"
                       >
                         <SkillIcon className={`h-5 w-5 flex-shrink-0 ${skill.color}`} />
-                        <span className="text-sm font-semibold text-gray-800">
+                        <span className="text-sm font-semibold text-gray-900 dark:text-gray-200">
                           {skill.name}
                         </span>
                       </div>
@@ -142,8 +142,8 @@ function Skills() {
         <div className="mt-14">
           <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <h3 className="text-2xl font-bold text-gray-900">Problem Solving Profiles</h3>
-              <p className="text-gray-600">
+              <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Problem Solving Profiles</h3>
+              <p className="text-gray-600 dark:text-gray-300">
                 Coding practice and profile links for competitive problem solving.
               </p>
             </div>
@@ -156,19 +156,20 @@ function Skills() {
                 href={profile.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-2xl border border-[#3cf26f]/20 bg-white p-5 shadow-md transition-all duration-300 hover:-translate-y-1 hover:border-[#3cf26f] hover:shadow-xl"
+                className="group flex items-center justify-between rounded-2xl border border-[#3cf26f]/20 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 shadow-md transition-all duration-300 hover:-translate-y-1 hover:border-[#3cf26f] hover:shadow-xl"
               >
                 <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-gray-50 p-2">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-white p-2">
                     <img
                       src={profile.logo}
                       alt={profile.name}
+                      loading="lazy"
                       className="h-full w-full object-contain"
                     />
                   </div>
-                  <span className="font-bold text-gray-900">{profile.name}</span>
+                  <span className="font-bold text-gray-900 dark:text-white">{profile.name}</span>
                 </div>
-                <FaExternalLinkAlt className="h-4 w-4 text-gray-400 transition-colors group-hover:text-[#2dd15f]" />
+                <FaExternalLinkAlt className="h-4 w-4 text-gray-400 dark:text-gray-500 transition-colors group-hover:text-[#2dd15f]" />
               </a>
             ))}
           </div>

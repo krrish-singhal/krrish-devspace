@@ -84,7 +84,7 @@ function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white">
+    <section id="contact" className="py-20 bg-white dark:bg-gray-950 transition-colors duration-300">
       {/* Toast Notification */}
       {toast && (
         <div className="fixed top-4 right-4 z-50 animate-slide-in">
@@ -112,10 +112,10 @@ function Contact() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-bold mb-4">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
             Get In <span className="text-[#3cf26f]">Touch</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+          <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg max-w-3xl mx-auto">
             Have a project in mind? Let's discuss how we can work together to bring your ideas to life.
           </p>
         </div>
@@ -123,8 +123,8 @@ function Contact() {
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Left Side - Contact Info */}
           <div>
-            <h3 className="text-3xl font-bold mb-6">Let's Start a Conversation</h3>
-            <p className="text-gray-600 text-lg mb-8 leading-relaxed">
+            <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white mb-6">Let's Start a Conversation</h3>
+            <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg mb-8 leading-relaxed">
               I'm always interested in new opportunities, challenging projects, and innovative ideas. Whether you have a project in mind or just want to chat about technology, feel free to reach out!
             </p>
 
@@ -135,8 +135,8 @@ function Contact() {
                   <Mail className="w-7 h-7 text-white" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 text-lg mb-1">Email</h4>
-                  <a href="mailto:krrishsinghal22@gmail.com" className="text-[#3cf26f] hover:underline">
+                  <h4 className="font-semibold text-gray-900 dark:text-white text-lg mb-1">Email</h4>
+                  <a href="mailto:krrishsinghal22@gmail.com" className="text-[#3cf26f] hover:underline break-all">
                     krrishsinghal22@gmail.com
                   </a>
                 </div>
@@ -147,73 +147,73 @@ function Contact() {
                   <MapPin className="w-7 h-7 text-white" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900 text-lg mb-1">Location</h4>
-                  <p className="text-gray-600">Ghaziabad, India</p>
+                  <h4 className="font-semibold text-gray-900 dark:text-white text-lg mb-1">Location</h4>
+                  <p className="text-gray-600 dark:text-gray-400">Ghaziabad, India</p>
                 </div>
               </div>
             </div>
 
             {/* Social Links */}
             <div>
-              <h4 className="font-semibold text-gray-900 text-lg mb-4">Follow Me</h4>
-              <div className="flex gap-3">
+              <h4 className="font-semibold text-gray-900 dark:text-white text-lg mb-4">Follow Me</h4>
+              <div className="flex flex-wrap gap-3">
                 <a
                   href="https://github.com/krrish-singhal"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-200 hover:bg-[#3cf26f] hover:text-white rounded-xl flex items-center justify-center transition-all duration-300"
+                  className="group w-12 h-12 bg-gray-200 dark:bg-gray-800 hover:bg-[#3cf26f] dark:hover:bg-[#3cf26f] rounded-xl flex items-center justify-center transition-all duration-300"
                   aria-label="GitHub"
                 >
-                  <Github className="w-5 h-5" />
+                  <Github className="w-5 h-5 text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors" />
                 </a>
                 <a
                   href="https://www.linkedin.com/in/krrish-singhal-4765b1302/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-200 hover:bg-[#3cf26f] hover:text-white rounded-xl flex items-center justify-center transition-all duration-300"
+                  className="group w-12 h-12 bg-gray-200 dark:bg-gray-800 hover:bg-[#3cf26f] dark:hover:bg-[#3cf26f] rounded-xl flex items-center justify-center transition-all duration-300"
                   aria-label="LinkedIn"
                 >
-                  <Linkedin className="w-5 h-5 text-gray-700" />
+                  <Linkedin className="w-5 h-5 text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors" />
                 </a>
                 <a
                   href="https://twitter.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-200 hover:bg-gray-300 rounded-xl flex items-center justify-center transition-all duration-300"
+                  className="group w-12 h-12 bg-gray-200 dark:bg-gray-800 hover:bg-[#3cf26f] dark:hover:bg-[#3cf26f] rounded-xl flex items-center justify-center transition-all duration-300"
                   aria-label="Twitter"
                 >
-                  <Twitter className="w-5 h-5 text-gray-700" />
+                  <Twitter className="w-5 h-5 text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors" />
                 </a>
                 <a
                   href="https://instagram.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-200 hover:bg-gray-300 rounded-xl flex items-center justify-center transition-all duration-300"
+                  className="group w-12 h-12 bg-gray-200 dark:bg-gray-800 hover:bg-[#3cf26f] dark:hover:bg-[#3cf26f] rounded-xl flex items-center justify-center transition-all duration-300"
                   aria-label="Instagram"
                 >
-                  <Instagram className="w-5 h-5 text-gray-700" />
+                  <Instagram className="w-5 h-5 text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors" />
                 </a>
                 <a
                   href="https://wa.me/918265940243"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 bg-gray-200 hover:bg-[#25D366] hover:text-white rounded-xl flex items-center justify-center transition-all duration-300"
+                  className="group w-12 h-12 bg-gray-200 dark:bg-gray-800 hover:bg-[#25D366] dark:hover:bg-[#25D366] rounded-xl flex items-center justify-center transition-all duration-300"
                   aria-label="WhatsApp"
                 >
-                  <MessageCircle className="w-5 h-5 text-gray-700" />
+                  <MessageCircle className="w-5 h-5 text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors" />
                 </a>
               </div>
             </div>
           </div>
 
           {/* Right Side - Contact Form */}
-          <div className="bg-gray-50 rounded-3xl p-8">
-            <h3 className="text-2xl font-bold mb-6">Send me a message</h3>
+          <div className="bg-gray-50 dark:bg-gray-900 border border-transparent dark:border-gray-800 rounded-3xl p-6 sm:p-8">
+            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">Send me a message</h3>
             
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="name" className="block text-gray-700 font-medium mb-2">
+                  <label htmlFor="name" className="block text-gray-700 dark:text-gray-300 font-medium mb-2">
                     Name <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -224,11 +224,11 @@ function Contact() {
                     onChange={handleChange}
                     required
                     placeholder="Your name"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#2973e4] focus:ring-2 focus:ring-[#2973e4]/20 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:border-[#3cf26f] focus:ring-2 focus:ring-[#3cf26f]/20 outline-none transition-all"
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-gray-700 font-medium mb-2">
+                  <label htmlFor="email" className="block text-gray-700 dark:text-gray-300 font-medium mb-2">
                     Email <span className="text-red-500">*</span>
                   </label>
                   <input
@@ -239,13 +239,13 @@ function Contact() {
                     onChange={handleChange}
                     required
                     placeholder="your.email@example.com"
-                    className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#2973e4] focus:ring-2 focus:ring-[#2973e4]/20 outline-none transition-all"
+                    className="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:border-[#3cf26f] focus:ring-2 focus:ring-[#3cf26f]/20 outline-none transition-all"
                   />
                 </div>
               </div>
 
               <div>
-                <label htmlFor="subject" className="block text-gray-700 font-medium mb-2">
+                <label htmlFor="subject" className="block text-gray-700 dark:text-gray-300 font-medium mb-2">
                   Subject <span className="text-red-500">*</span>
                 </label>
                 <input
@@ -256,12 +256,12 @@ function Contact() {
                   onChange={handleChange}
                   required
                   placeholder="What's this about?"
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#2973e4] focus:ring-2 focus:ring-[#2973e4]/20 outline-none transition-all"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:border-[#3cf26f] focus:ring-2 focus:ring-[#3cf26f]/20 outline-none transition-all"
                 />
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-gray-700 font-medium mb-2">
+                <label htmlFor="message" className="block text-gray-700 dark:text-gray-300 font-medium mb-2">
                   Message <span className="text-red-500">*</span>
                 </label>
                 <textarea
@@ -272,7 +272,7 @@ function Contact() {
                   required
                   rows="6"
                   placeholder="Tell me about your project..."
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#3cf26f] focus:ring-2 focus:ring-[#3cf26f]/20 outline-none transition-all resize-none"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-900 dark:text-white focus:border-[#3cf26f] focus:ring-2 focus:ring-[#3cf26f]/20 outline-none transition-all resize-none"
                 ></textarea>
               </div>
 

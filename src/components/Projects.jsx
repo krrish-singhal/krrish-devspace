@@ -1,3 +1,4 @@
+import { memo } from 'react';
 import {
   FaCarSide,
   FaComments,
@@ -49,6 +50,16 @@ const projectSections = [
           'Built an end-to-end event and ticket management ecosystem where organizers can host, manage, approve, and execute events with custom forms, payments, email automation, and dashboards.',
         tags: ['Next.js', 'Payment Gateway', 'Role-Based Access', 'Email Automation'],
         live: 'https://www.ticketlelo.com',
+      },
+      {
+        title: 'eJamaath',
+        period: '2026 - Present',
+        icon: FaServer,
+        image: '/ejamaath.png',
+        description:
+          'Developed a centralized administration platform to digitize mosque (Mahal) operations and community management. Engineered a robust multi-tenant ecosystem featuring automated billing, dynamic certificate generation, comprehensive member census tracking, and inventory management across secure, localized custom portals.',
+        tags: ['SaaS Platform', 'Multi-tenant', 'Role-Based Access', 'Next.js', 'Payment Gateway', 'Database Optimization'],
+        live: 'https://www.ejamaath.com',
       },
     ],
   },
@@ -158,12 +169,13 @@ function ProjectCard({ project }) {
   const hasActions = project.github || project.live;
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-      <div className={`relative h-44 overflow-hidden ${project.image ? 'bg-gray-100' : project.visual}`}>
+    <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-white dark:bg-gray-900 border border-transparent dark:border-gray-800 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+      <div className={`relative h-44 overflow-hidden ${project.image ? 'bg-gray-100 dark:bg-gray-800' : project.visual}`}>
         {project.image ? (
           <img
             src={project.image}
             alt={project.title}
+            loading="lazy"
             className="h-full w-full object-cover"
           />
         ) : (
@@ -171,14 +183,14 @@ function ProjectCard({ project }) {
             <ProjectIcon className="h-16 w-16" />
           </div>
         )}
-        <div className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-gray-800 shadow-sm">
+        <div className="absolute left-4 top-4 rounded-full bg-white/95 dark:bg-gray-950/95 px-3 py-1 text-xs font-bold text-gray-800 dark:text-gray-200 shadow-sm">
           {project.period}
         </div>
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="text-xl font-bold text-gray-900">{project.title}</h3>
-        <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600">
+        <h3 className="text-xl font-bold text-gray-900 dark:text-white">{project.title}</h3>
+        <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
           {project.description}
         </p>
 
@@ -186,7 +198,7 @@ function ProjectCard({ project }) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-700"
+              className="rounded-full bg-gray-100 dark:bg-gray-800 px-3 py-1 text-xs font-semibold text-gray-700 dark:text-gray-300"
             >
               {tag}
             </span>
@@ -200,7 +212,7 @@ function ProjectCard({ project }) {
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-gray-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-800"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-gray-900 dark:bg-gray-800 border border-transparent dark:border-gray-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-800 dark:hover:bg-gray-800"
               >
                 <FaGithub className="h-4 w-4" />
                 Code
@@ -226,13 +238,13 @@ function ProjectCard({ project }) {
 
 function Projects() {
   return (
-    <section id="projects" className="py-20 bg-gray-50">
+    <section id="projects" className="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-5xl md:text-6xl font-bold mb-4">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-4">
             My <span className="text-[#3cf26f]">Projects</span>
           </h2>
-          <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+          <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg max-w-3xl mx-auto">
             Production platforms, web applications, and mobile app projects grouped by the work they represent.
           </p>
         </div>
@@ -249,9 +261,9 @@ function Projects() {
                       <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3cf26f] to-[#2dd15f] text-white">
                         <SectionIcon className="h-6 w-6" />
                       </span>
-                      <h3 className="text-3xl font-bold text-gray-900">{section.title}</h3>
+                      <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">{section.title}</h3>
                     </div>
-                    <p className="max-w-3xl text-gray-600">{section.subtitle}</p>
+                    <p className="max-w-3xl text-gray-600 dark:text-gray-400">{section.subtitle}</p>
                   </div>
                 </div>
 
@@ -270,7 +282,7 @@ function Projects() {
             href="https://github.com/krrish-singhal"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-gray-900 px-8 py-4 font-semibold text-white shadow-lg transition-all duration-300 hover:bg-gray-800"
+            className="inline-flex items-center gap-2 rounded-full bg-gray-900 dark:bg-gray-800 border border-transparent dark:border-gray-800 px-8 py-4 font-semibold text-white shadow-lg transition-all duration-300 hover:bg-gray-800 dark:hover:bg-gray-800"
           >
             <FaGithub className="h-5 w-5" />
             View All Projects on GitHub
@@ -281,4 +293,4 @@ function Projects() {
   );
 }
 
-export default Projects;
+export default memo(Projects);

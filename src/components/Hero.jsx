@@ -87,7 +87,7 @@ function Hero() {
   };
 
   return (
-    <section id="hero" className="min-h-screen bg-white pt-20 pb-16">
+    <section id="hero" className="min-h-screen bg-white dark:bg-gray-950 pt-20 pb-16 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 min-h-[calc(100vh-120px)]">
           {/* Left Content */}
@@ -96,19 +96,19 @@ function Hero() {
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#3cf26f]/15 text-[#2dd15f]">
                 <FaHandSparkles className="h-5 w-5" />
               </span>
-              <span className="text-gray-600 text-lg">Hello, I'm</span>
+              <span className="text-gray-600 dark:text-gray-400 text-base sm:text-lg">Hello, I'm</span>
             </div>
             
-            <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-gray-900 leading-tight">
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-gray-900 dark:text-white leading-tight">
               Krrish Singhal
             </h1>
             
-            <h2 className="text-3xl md:text-4xl font-semibold text-gray-700 min-h-[3rem]">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-gray-700 dark:text-gray-300 min-h-[3rem]">
               {displayText}
               <span className="animate-pulse">|</span>
             </h2>
             
-            <p className="text-gray-600 text-lg leading-relaxed max-w-2xl">
+            <p className="text-gray-600 dark:text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl">
               I'm Krrish Singhal, a Full Stack Developer passionate about building modern web applications and creating impactful digital experiences. Currently pursuing B.Tech in Computer Science and Engineering at KIET, Ghaziabad.
             </p>
             
@@ -129,7 +129,7 @@ function Hero() {
                   href="https://github.com/krrish-singhal"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 dark:bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
                   aria-label="GitHub"
                 >
                   <FaGithub className="w-5 h-5" />
@@ -138,7 +138,7 @@ function Hero() {
                   href="https://www.linkedin.com/in/krrish-singhal-4765b1302/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 dark:bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
                   aria-label="LinkedIn"
                 >
                   <FaLinkedinIn className="w-5 h-5" />
@@ -147,7 +147,7 @@ function Hero() {
                   href="https://x.com/krrish_sin99953"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 dark:bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
                   aria-label="Twitter"
                 >
                   <FaTwitter className="w-5 h-5" />
@@ -156,7 +156,7 @@ function Hero() {
                   href="https://www.instagram.com/krrish_singhal_"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
+                  className="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 dark:bg-gray-800 text-white hover:bg-[#3cf26f] transition-all duration-300"
                   aria-label="Instagram"
                 >
                   <FaInstagram className="w-5 h-5" />
@@ -169,7 +169,7 @@ function Hero() {
           <div className="flex-1 flex justify-center lg:justify-end">
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-br from-[#3cf26f]/20 to-[#2dd15f]/20 rounded-full blur-3xl"></div>
-              <div className="relative w-[400px] h-[400px] rounded-full overflow-hidden border-8 border-white shadow-2xl">
+              <div className="relative w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] md:w-[400px] md:h-[400px] rounded-full overflow-hidden border-8 border-white dark:border-gray-800 shadow-2xl transition-all duration-300">
                 <img
                   src="https://i.imgur.com/1eY8Vuv.jpeg"
                   alt="Krrish Singhal"
@@ -203,22 +203,22 @@ function Hero() {
           onClick={() => setIsCvModalOpen(false)}
         >
           <div
-            className="w-full max-w-lg rounded-2xl bg-white p-6 shadow-2xl"
+            className="w-full max-w-lg rounded-2xl bg-white dark:bg-gray-900 p-6 shadow-2xl border border-gray-100 dark:border-gray-800"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="mb-5 flex items-start justify-between gap-4">
               <div>
-                <h3 id="cv-modal-title" className="text-2xl font-bold text-gray-900">
+                <h3 id="cv-modal-title" className="text-2xl font-bold text-gray-900 dark:text-white">
                   Choose CV Type
                 </h3>
-                <p className="mt-1 text-sm text-gray-600">
+                <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
                   Select the resume version you want to open.
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setIsCvModalOpen(false)}
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-750"
                 aria-label="Close CV options"
               >
                 <FaTimes className="h-4 w-4" />
@@ -238,17 +238,17 @@ function Hero() {
                     disabled={!hasLink}
                     className={`group rounded-xl border p-5 text-left transition-all duration-300 ${
                       hasLink
-                        ? 'border-[#3cf26f]/40 hover:-translate-y-1 hover:border-[#3cf26f] hover:shadow-lg'
-                        : 'cursor-not-allowed border-gray-200 bg-gray-50 opacity-80'
+                        ? 'border-[#3cf26f]/40 hover:-translate-y-1 hover:border-[#3cf26f] hover:shadow-lg bg-white dark:bg-gray-800 dark:hover:bg-gray-700'
+                        : 'cursor-not-allowed border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 opacity-80'
                     }`}
                   >
                     <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#3cf26f]/15 text-[#2dd15f]">
                       <OptionIcon className="h-6 w-6" />
                     </span>
-                    <span className="block text-base font-bold text-gray-900">
+                    <span className="block text-base font-bold text-gray-900 dark:text-white">
                       {option.title}
                     </span>
-                    <span className="mt-2 block text-sm leading-relaxed text-gray-600">
+                    <span className="mt-2 block text-sm leading-relaxed text-gray-600 dark:text-gray-400">
                       {option.description}
                     </span>
                     <div className="mt-4">
