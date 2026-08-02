@@ -140,26 +140,6 @@ const projectSections = [
         tags: ['React Native', 'Node.js', 'WebSockets', 'Express.js'],
         github: 'https://github.com/krrish-singhal/baatchit-app',
       },
-      {
-        title: 'Kanchan CRM',
-        period: '2026',
-        icon: FaUsersCog,
-        visual: 'bg-gradient-to-br from-slate-800 via-emerald-700 to-lime-500',
-        description:
-          'Built a scalable CRM application for customer management, lead tracking, workflow organization, communication management, centralized dashboards, and automation-driven visibility.',
-        tags: ['React Native', 'Node.js', 'Firebase', 'Role-Based Access Control'],
-        github: 'https://github.com/krrish-singhal/kanchan-crm',
-      },
-      {
-        title: 'Dorise',
-        period: '2026',
-        icon: FaUserTie,
-        visual: 'bg-gradient-to-br from-violet-800 via-fuchsia-700 to-orange-500',
-        description:
-          'Developed a full-stack astrology and consultation mobile application at Vinkura AI with personalized horoscope insights, recommendations, consultation experiences, and secure user management.',
-        tags: ['React Native', 'Node.js', 'Firebase', 'Authentication Systems'],
-        github: 'https://github.com/krrish-singhal/dorise-app',
-      },
     ],
   },
 ];
