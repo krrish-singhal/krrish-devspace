@@ -1,22 +1,25 @@
-import { FaAws, FaAward, FaCertificate, FaCloud, FaNetworkWired } from 'react-icons/fa';
+import { FaCertificate, FaCloud } from 'react-icons/fa';
+import InfosysImage from '../assets/infosys.png';
+import CiscoImage from '../assets/cisco.png';
+import AwsImage from '../assets/aws.png';
 
 const certifications = [
   {
     title: 'Infosys Springboard',
     focus: 'Professional technology learning and skill development certification.',
-    icon: FaAward,
+    image: InfosysImage,
     accent: 'from-blue-700 to-cyan-500',
   },
   {
     title: 'Cisco Networking',
     focus: 'Networking fundamentals, connectivity concepts, and infrastructure basics.',
-    icon: FaNetworkWired,
+    image: CiscoImage,
     accent: 'from-sky-700 to-emerald-500',
   },
   {
     title: 'AWS Cloud',
     focus: 'Cloud computing fundamentals, AWS services, and deployment concepts.',
-    icon: FaAws,
+    image: AwsImage,
     accent: 'from-orange-500 to-slate-900',
   },
 ];
@@ -36,17 +39,19 @@ function Certifications() {
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {certifications.map((certification) => {
-            const CertificationIcon = certification.icon;
-
             return (
               <article
                 key={certification.title}
                 className="rounded-2xl bg-white dark:bg-gray-800 border border-transparent dark:border-gray-800 p-7 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
               >
-                <div
-                  className={`mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br ${certification.accent} text-white`}
-                >
-                  <CertificationIcon className="h-8 w-8" />
+                <div className="mb-6 flex h-16 items-center">
+                  {certification.icon ? (
+                    <div className={`flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br ${certification.accent} text-white overflow-hidden`}>
+                      <certification.icon className="h-8 w-8" />
+                    </div>
+                  ) : (
+                    <img src={certification.image} alt={certification.title} className="max-h-16 w-auto object-contain" />
+                  )}
                 </div>
 
                 <div className="mb-4 flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-[#2dd15f]">

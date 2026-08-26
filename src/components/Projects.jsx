@@ -14,6 +14,11 @@ import {
   FaWhatsapp,
 } from 'react-icons/fa';
 import OrbixImage from '../assets/Orbix.png';
+import GetHiredImage from '../assets/get_hired.png';
+import AupulensImage from '../assets/aupulens.png';
+import DevaWallsImage from '../assets/deva_walls.png';
+import MSTradersImage from '../assets/mas_traders.png';
+
 
 const projectSections = [
   {
@@ -60,6 +65,16 @@ const projectSections = [
           'Developed a centralized administration platform to digitize mosque (Mahal) operations and community management. Engineered a robust multi-tenant ecosystem featuring automated billing, dynamic certificate generation, comprehensive member census tracking, and inventory management across secure, localized custom portals.',
         tags: ['SaaS Platform', 'Multi-tenant', 'Role-Based Access', 'Next.js', 'Payment Gateway', 'Database Optimization'],
         live: 'https://www.ejamaath.com',
+      },
+      {
+        title: 'Aupulens',
+        period: '2026 - Present',
+        icon: FaServer,
+        image: AupulensImage,
+        description:
+          'An AI native automation system designed for businesses to handle everything required for their business and make every workflow of the user to their fingertips.',
+        tags: ['AI Automation', 'B2B', 'Workflow Management'],
+        live: 'https://aupulens-erp.vercel.app',
       },
     ],
   },
@@ -113,6 +128,17 @@ const projectSections = [
         github: 'https://github.com/krrish-singhal/craving-cart',
         live: 'https://craving-cart.vercel.app',
       },
+      {
+        title: 'Get Hired',
+        period: '2026',
+        icon: FaGraduationCap,
+        image: GetHiredImage,
+        description:
+          'Built a MERN-based placement intelligence platform with secure authentication, real-time market insights, targeted skill-building modules, college-specific placement analytics, and responsive dashboards for student career preparation.',
+        tags: ['MERN Stack', 'Analytics', 'Dashboards', 'Authentication'],
+        github: 'https://github.com/krrish-singhal/GetHired',
+        live: 'https://get-hired-lyart.vercel.app/',
+      },
     ],
   },
   {
@@ -121,14 +147,25 @@ const projectSections = [
     icon: FaMobileAlt,
     projects: [
       {
-        title: 'Nexent',
-        period: 'Mobile E-Commerce Platform',
+        title: 'MS Traders',
+        period: '2026',
         icon: FaShoppingBag,
-        visual: 'bg-gradient-to-br from-emerald-600 via-cyan-700 to-slate-900',
+        image: MSTradersImage,
+        imageClassName: 'h-full w-full object-contain py-2',
         description:
-          'Developed a production-ready e-commerce mobile application with secure authentication, product browsing, order management, payment integration, responsive UI, and scalable backend communication.',
-        tags: ['React Native', 'Node.js', 'MongoDB', 'Payment Gateway Integration'],
-        github: 'https://github.com/krrish-singhal/nexent-app',
+          'Grocery mobile application providing seamless product browsing, cart management, secure checkout, and reliable delivery tracking for an enhanced shopping experience.',
+        tags: ['React Native', 'E-Commerce', 'Grocery'],
+      },
+      {
+        title: 'Deva Walls',
+        period: '2026',
+        icon: FaMobileAlt,
+        image: DevaWallsImage,
+        imageClassName: 'h-full w-full object-contain py-2',
+        bgClass: 'bg-[#ffde59]',
+        description:
+          'A comprehensive wallpaper application featuring a vast collection of God wallpapers with personal image customization capabilities.',
+        tags: ['React Native', 'Wallpapers', 'Customization'],
       },
       {
         title: 'Baatchit',
@@ -150,13 +187,13 @@ function ProjectCard({ project }) {
 
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-white dark:bg-gray-900 border border-transparent dark:border-gray-800 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
-      <div className={`relative h-44 overflow-hidden ${project.image ? 'bg-gray-100 dark:bg-gray-800' : project.visual}`}>
+      <div className={`relative h-44 overflow-hidden ${project.bgClass || (project.image ? 'bg-gray-100 dark:bg-gray-800' : project.visual)}`}>
         {project.image ? (
           <img
             src={project.image}
             alt={project.title}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className={project.imageClassName || "h-full w-full object-cover"}
           />
         ) : (
           <div className="flex h-full items-center justify-center text-white">
