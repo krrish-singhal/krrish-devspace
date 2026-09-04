@@ -15,7 +15,7 @@ import {
 } from 'react-icons/fa';
 import OrbixImage from '../assets/Orbix.png';
 import GetHiredImage from '../assets/get_hired.png';
-import AupulensImage from '../assets/aupulens.png';
+
 import DevaWallsImage from '../assets/deva_walls.png';
 import MSTradersImage from '../assets/mas_traders.png';
 
@@ -66,16 +66,7 @@ const projectSections = [
         tags: ['SaaS Platform', 'Multi-tenant', 'Role-Based Access', 'Next.js', 'Payment Gateway', 'Database Optimization'],
         live: 'https://www.ejamaath.com',
       },
-      {
-        title: 'Aupulens',
-        period: '2026 - Present',
-        icon: FaServer,
-        image: AupulensImage,
-        description:
-          'An AI native automation system designed for businesses to handle everything required for their business and make every workflow of the user to their fingertips.',
-        tags: ['AI Automation', 'B2B', 'Workflow Management'],
-        live: 'https://aupulens-erp.vercel.app',
-      },
+
     ],
   },
   {
