@@ -23,13 +23,13 @@ const cvOptions = [
   {
     title: 'Web Development CV',
     description: 'Full-stack web projects, live platforms, and backend work.',
-    href: 'https://drive.google.com/file/d/1PUXdyiBW4EOisG_LKW5pkS5TnZ2L_kFq/view?usp=sharing',
+    href: 'https://drive.google.com/file/d/1tFzs896ActXmQ0tDsXEphqfCZOkrmLZB/view?usp=sharing',
     icon: FaLaptopCode,
   },
   {
     title: 'App Development CV',
     description: 'React Native apps, mobile product flows, and app backend work.',
-    href: 'https://drive.google.com/file/d/1Jy5H4cieHYovaCul88_3rMd2S-DcU372/view?usp=sharing',
+    href: 'https://drive.google.com/file/d/1tK7NfwCutyUD61rXQMNKm3iq_ToLnEJS/view?usp=sharing',
     icon: FaMobileAlt,
   },
 ];
