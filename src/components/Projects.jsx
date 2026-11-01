@@ -54,7 +54,7 @@ const projectSections = [
         description:
           'Built an end-to-end event and ticket management ecosystem where organizers can host, manage, approve, and execute events with custom forms, payments, email automation, and dashboards.',
         tags: ['Next.js', 'Payment Gateway', 'Role-Based Access', 'Email Automation'],
-        live: 'https://www.ticketlelo.com',
+        live: 'https://www.ticketlelo.in',
       },
       {
         title: 'eJamaath',
