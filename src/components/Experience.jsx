@@ -15,32 +15,6 @@ function Experience() {
         'Improve product reliability, user flows, API communication, and maintainability across live applications.',
       ],
     },
-    {
-      title: 'React Native and Node.js Developer Intern',
-      company: 'White Mirror Solutions Private Limited',
-      role: 'Software Development Intern',
-      duration: 'Internship',
-      location: 'Remote',
-      description:
-        'Contributed to mobile and backend feature development while working with the team on implementation, issue fixing, and delivery-focused improvements.',
-      highlights: [
-        'Built and refined application screens, server-side flows, authentication logic, and data handling.',
-        'Supported debugging, performance improvements, and clean handoff of completed modules.',
-      ],
-    },
-    {
-      title: 'React Native Developer Intern',
-      company: 'Vinkura AI',
-      role: 'Mobile App Development Intern',
-      duration: 'Internship',
-      location: 'Remote',
-      description:
-        'Developed user-facing mobile app flows for an astrology and consultation product, focusing on smooth onboarding, chat interaction, and secure user access.',
-      highlights: [
-        'Worked on consultation-driven experiences, personalized content delivery, and customer-facing journeys.',
-        'Coordinated with the team to improve usability, app stability, and feature completeness.',
-      ],
-    },
   ];
 
   return (

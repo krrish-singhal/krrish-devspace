@@ -146,6 +146,7 @@ const projectSections = [
         description:
           'Grocery mobile application providing seamless product browsing, cart management, secure checkout, and reliable delivery tracking for an enhanced shopping experience.',
         tags: ['React Native', 'E-Commerce', 'Grocery'],
+        live: 'https://play.google.com/store/apps/details?id=in.mstraders.grocery',
       },
       {
         title: 'Deva Walls',
@@ -157,6 +158,7 @@ const projectSections = [
         description:
           'A comprehensive wallpaper application featuring a vast collection of God wallpapers with personal image customization capabilities.',
         tags: ['React Native', 'Wallpapers', 'Customization'],
+        github: 'https://github.com/krrish-singhal/devawalls',
       },
       {
         title: 'Baatchit',
